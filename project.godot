@@ -1,0 +1,14 @@
+; Configurazione minima per Godot 4 (Forward+)
+config_version=5
+
+[application]
+config/name="Echoes of the Coast"
+; Scena che verrà avviata automaticamente
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+
+[rendering]
+; Attiva anti-aliasing MSAA 4x per bordi puliti in 3D
+anti_aliasing/quality/msaa_3d=2
+; Qualità delle ombre direzionali (sole)
+lights_and_shadows/directional_shadow/size=4096

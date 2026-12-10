@@ -1,0 +1,6 @@
+# Cache interna di Godot 4
+.godot/
+
+# File di importazione temporanei ed export
+*.translation
+export_presets.cfg
